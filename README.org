@@ -4,6 +4,6 @@ A dependency-free Common Lisp library for computing played-game Buchholz and Son
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/poyeshsoftware/score-trail.git     |
-| commit  | 0000000                                                    |
+| commit  | 3f5147f                                                    |
 | systems | score-trail                                               |
 |---------+------------------------------------------------------------|
