@@ -1,0 +1,9 @@
+* score-trail
+
+A dependency-free Common Lisp library for computing played-game Buchholz and Sonneborn-Berger tie breaks with exact rational arithmetic and a per-opponent audit trail.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://github.com/poyeshsoftware/score-trail.git     |
+| commit  | 0000000                                                    |
+| systems | score-trail                                               |
+|---------+------------------------------------------------------------|
